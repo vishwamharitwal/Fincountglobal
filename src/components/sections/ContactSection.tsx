@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState } from 'react';
 import {
@@ -111,7 +111,7 @@ export default function ContactFooterWidgets({
                   <Briefcase className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Careers at FincountGlobal</span>
                 </div>
-                <h3 className="mt-4 text-xl font-bold">Join our 40–45 person India accounting team</h3>
+                <h3 className="mt-4 text-xl font-bold">Join our dedicated India accounting team</h3>
                 <p className="mt-2 text-sm leading-relaxed text-white/90">
                   Hiring Staff Accountants, Senior Reviewers, and Tax / Payroll Specialists fluent in cloud ledgers.
                 </p>

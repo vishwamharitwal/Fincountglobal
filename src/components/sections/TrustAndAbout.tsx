@@ -13,7 +13,7 @@ export default function TrustAndAbout() {
         <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <h2 className="text-3xl font-bold tracking-tight text-[#1C1C1C] sm:text-4xl">
-              An India-based 40–45 person accounting practice built for reliability.
+              A dedicated India-based accounting practice built for reliability.
             </h2>
           </div>
           <div className="lg:col-span-5">

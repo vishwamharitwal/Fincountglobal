@@ -8,6 +8,8 @@ import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
 import { SERVICE_TABS, SERVICES } from '@/data/fincount';
 
 const TOP_LINKS = [
+  { label: 'Hire a Team', href: '/services#hire-team' },
+  { label: 'Industries', href: '/industries' },
   { label: 'Pricing', href: '/pricing' },
   { label: 'Software', href: '/software' },
   { label: 'About', href: '/about' },
@@ -52,6 +54,17 @@ export default function Navbar() {
 
         {/* Desktop Nav */}
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+          <Link
+            href="/"
+            className={`text-sm font-medium transition-colors ${
+              pathname === '/'
+                ? 'font-semibold text-[#1C1C1C] underline decoration-[#38BDF8] decoration-2 underline-offset-4'
+                : 'text-[#1C1C1C]/75 hover:text-[#1C1C1C]'
+            }`}
+          >
+            Home
+          </Link>
+
           {/* Services Mega-Dropdown */}
           <div ref={dropdownRef} className="relative">
             <button

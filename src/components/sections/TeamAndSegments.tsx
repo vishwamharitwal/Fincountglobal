@@ -308,7 +308,7 @@ export default function TeamAndSegments({ onTalkToUs }: TeamAndSegmentsProps) {
                 Schedule a Call
               </button>
               <a
-                href="#pricing"
+                href="/pricing"
                 className="rounded-full border border-white/30 bg-transparent px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/10"
               >
                 View Pricing
