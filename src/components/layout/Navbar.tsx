@@ -16,21 +16,40 @@ const TOP_LINKS = [
   { label: 'Contact', href: '/contact' },
 ];
 
+const WHY_US_LINKS = [
+  {
+    label: 'Why FincountGlobal',
+    href: '/why-us',
+    note: 'Flexible sales figure handling, 2-tier review & overnight delivery',
+  },
+  {
+    label: 'Data Security & Governance',
+    href: '/data-security',
+    note: 'Work in your VDI perimeter or on our NDA-backed workstations',
+  },
+];
+
 export default function Navbar() {
   const pathname = usePathname();
   const [servicesOpen, setServicesOpen] = useState(false);
+  const [whyUsOpen, setWhyUsOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const whyUsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onClickOutside = (e: MouseEvent) => {
       if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
         setServicesOpen(false);
       }
+      if (whyUsRef.current && !whyUsRef.current.contains(e.target as Node)) {
+        setWhyUsOpen(false);
+      }
     };
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
         setServicesOpen(false);
+        setWhyUsOpen(false);
         setMobileOpen(false);
       }
     };
@@ -53,10 +72,10 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-6 lg:flex" aria-label="Primary navigation">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-6" aria-label="Primary navigation">
           <Link
             href="/"
-            className={`text-sm font-medium transition-colors ${
+            className={`whitespace-nowrap text-sm font-medium transition-colors ${
               pathname === '/'
                 ? 'font-semibold text-[#1C1C1C] underline decoration-[#38BDF8] decoration-2 underline-offset-4'
                 : 'text-[#1C1C1C]/75 hover:text-[#1C1C1C]'
@@ -69,9 +88,12 @@ export default function Navbar() {
           <div ref={dropdownRef} className="relative">
             <button
               type="button"
-              onClick={() => setServicesOpen(prev => !prev)}
+              onClick={() => {
+                setServicesOpen(prev => !prev);
+                setWhyUsOpen(false);
+              }}
               aria-expanded={servicesOpen}
-              className={`inline-flex cursor-pointer items-center gap-1 text-sm font-semibold transition-colors ${
+              className={`inline-flex cursor-pointer items-center gap-1 whitespace-nowrap text-sm font-semibold transition-colors ${
                 pathname.startsWith('/services') || servicesOpen
                   ? 'text-[#1C1C1C]'
                   : 'text-[#1C1C1C]/75 hover:text-[#1C1C1C]'
@@ -138,13 +160,62 @@ export default function Navbar() {
             </AnimatePresence>
           </div>
 
+          {/* Why Us Dropdown */}
+          <div ref={whyUsRef} className="relative">
+            <button
+              type="button"
+              onClick={() => {
+                setWhyUsOpen(prev => !prev);
+                setServicesOpen(false);
+              }}
+              aria-expanded={whyUsOpen}
+              className={`inline-flex cursor-pointer items-center gap-1 whitespace-nowrap text-sm font-semibold transition-colors ${
+                pathname === '/why-us' || pathname === '/data-security' || whyUsOpen
+                  ? 'text-[#1C1C1C]'
+                  : 'text-[#1C1C1C]/75 hover:text-[#1C1C1C]'
+              }`}
+            >
+              <span>Why Us</span>
+              <ChevronDown
+                className={`h-4 w-4 transition-transform duration-200 ${whyUsOpen ? 'rotate-180' : ''}`}
+                aria-hidden="true"
+              />
+            </button>
+
+            <AnimatePresence>
+              {whyUsOpen && (
+                <motion.div
+                  initial={{ opacity: 0, y: 8 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: 6 }}
+                  transition={{ duration: 0.16 }}
+                  className="absolute left-0 top-full z-50 mt-3 w-80 rounded-2xl border border-[#1C1C1C]/12 bg-white p-3 shadow-[0_24px_60px_-20px_rgba(28,28,28,0.28)]"
+                >
+                  <div className="space-y-1">
+                    {WHY_US_LINKS.map(item => (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        onClick={() => setWhyUsOpen(false)}
+                        className="block rounded-xl p-3 transition-colors hover:bg-[#F8FAFC]"
+                      >
+                        <p className="text-sm font-bold text-[#1C1C1C]">{item.label}</p>
+                        <p className="mt-0.5 text-xs leading-relaxed text-[#1C1C1C]/70">{item.note}</p>
+                      </Link>
+                    ))}
+                  </div>
+                </motion.div>
+              )}
+            </AnimatePresence>
+          </div>
+
           {TOP_LINKS.map(link => {
             const active = pathname === link.href;
             return (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm font-medium transition-colors ${
+                className={`whitespace-nowrap text-sm font-medium transition-colors ${
                   active ? 'font-semibold text-[#1C1C1C] underline decoration-[#38BDF8] decoration-2 underline-offset-4' : 'text-[#1C1C1C]/75 hover:text-[#1C1C1C]'
                 }`}
               >
@@ -193,6 +264,16 @@ export default function Navbar() {
                 Services (All 20)
               </Link>
               <div className="grid grid-cols-2 gap-2">
+                {WHY_US_LINKS.map(item => (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    onClick={() => setMobileOpen(false)}
+                    className="rounded-xl bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-semibold text-[#1C1C1C]"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
                 {TOP_LINKS.map(link => (
                   <Link
                     key={link.href}

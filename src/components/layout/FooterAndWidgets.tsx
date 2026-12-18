@@ -47,8 +47,10 @@ export default function FooterAndWidgets() {
             <div>
               <h3 className="text-xs font-semibold uppercase tracking-wider text-[#38BDF8]">Company</h3>
               <ul className="mt-3 space-y-2 text-sm text-white/78">
+                <li><Link href="/why-us" className="hover:text-[#38BDF8]">Why FincountGlobal</Link></li>
+                <li><Link href="/data-security" className="hover:text-[#38BDF8]">Data Security</Link></li>
                 <li><Link href="/about" className="hover:text-[#38BDF8]">About &amp; Roadmap</Link></li>
-                <li><Link href="/about#who-we-help" className="hover:text-[#38BDF8]">Who We Help</Link></li>
+                <li><Link href="/industries" className="hover:text-[#38BDF8]">Industries</Link></li>
                 <li><Link href="/software" className="hover:text-[#38BDF8]">Our Software</Link></li>
                 <li><Link href="/pricing" className="hover:text-[#38BDF8]">Pricing Models</Link></li>
               </ul>
@@ -160,7 +162,7 @@ export default function FooterAndWidgets() {
           type="button"
           onClick={() => setChatOpen(prev => !prev)}
           aria-label="Toggle quick chat"
-          className="inline-flex h-12 cursor-pointer items-center gap-2.5 rounded-full bg-[#38BDF8] px-5 text-sm font-semibold text-[#1C1C1C] shadow-[0_12px_28px_-8px_rgba(56,189,248,0.45)] transition-transform duration-200 hover:scale-[1.03] hover:bg-[#1C1C1C] hover:text-white"
+          className="inline-flex h-12 cursor-pointer items-center gap-2.5 rounded-full bg-[#38BDF8] px-5 text-sm font-semibold text-[#1C1C1C] shadow-[0_10px_24px_-8px_rgba(28,28,28,0.28)] transition-transform duration-200 hover:scale-[1.03] hover:bg-[#1C1C1C] hover:text-white"
         >
           <MessageSquare className="h-4 w-4" aria-hidden="true" />
           <span>Quick Chat</span>

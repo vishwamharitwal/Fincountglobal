@@ -14,10 +14,7 @@ export default function IndustriesPage() {
     <>
       <section className="bg-[#F8FAFC] py-14 sm:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <span className="inline-block rounded-full bg-[#38BDF8] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#1C1C1C]">
-            8 Core Sectors
-          </span>
-          <h1 className="mt-4 max-w-3xl text-3xl font-bold tracking-tight text-[#1C1C1C] sm:text-5xl">
+          <h1 className="max-w-3xl text-3xl font-bold tracking-tight text-[#1C1C1C] sm:text-5xl">
             Domain-ready accounting across 8 core sectors.
           </h1>
           <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#1C1C1C]/75">
@@ -29,18 +26,12 @@ export default function IndustriesPage() {
       <section className="border-t border-[#1C1C1C]/10 bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {INDUSTRIES.map((industry, idx) => (
+            {INDUSTRIES.map(industry => (
               <div
                 key={industry.name}
-                className="flex flex-col justify-between rounded-2xl border border-[#1C1C1C]/12 bg-[#F8FAFC] p-6 transition-all hover:-translate-y-0.5 hover:border-[#38BDF8] hover:bg-white hover:shadow-[0_18px_36px_-20px_rgba(28,28,28,0.2)]"
+                className="flex flex-col justify-between rounded-2xl border border-[#1C1C1C]/12 bg-[#F8FAFC] p-6 transition-all hover:-translate-y-0.5 hover:border-[#1C1C1C] hover:bg-white hover:shadow-[0_14px_28px_-18px_rgba(28,28,28,0.18)]"
               >
                 <div>
-                  <div className="mb-3 flex items-center justify-between">
-                    <span className="font-mono text-xs font-bold text-[#1C1C1C]/45">
-                      {String(idx + 1).padStart(2, '0')}
-                    </span>
-                    <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" aria-hidden="true" />
-                  </div>
                   <h2 className="text-lg font-bold text-[#1C1C1C]">{industry.name}</h2>
                   <p className="mt-2 text-sm leading-relaxed text-[#1C1C1C]/72">{industry.note}</p>
                 </div>

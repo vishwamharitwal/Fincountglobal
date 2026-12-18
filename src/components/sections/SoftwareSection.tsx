@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { ArrowUpRight, Check, ExternalLink } from 'lucide-react';
 import SpotlightCard from '@/components/ui/SpotlightCard';
 import { SOFTWARE_PRODUCTS } from '@/data/fincount';
@@ -57,15 +58,25 @@ export default function SoftwareSection({ onRequestDemo }: SoftwareSectionProps)
                     <span>Request Demo</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </button>
-                  <a
-                    href={tool.liveUrl}
-                    target={isExternal ? '_blank' : undefined}
-                    rel={isExternal ? 'noopener noreferrer' : undefined}
-                    className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full border border-[#1C1C1C]/20 bg-white px-4 py-2.5 text-xs font-semibold text-[#1C1C1C] transition-colors hover:border-[#38BDF8] hover:text-[#1C1C1C]"
-                  >
-                    <span>{isExternal ? 'Open App' : 'Learn More'}</span>
-                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                  </a>
+                  {isExternal ? (
+                    <a
+                      href={tool.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full border border-[#1C1C1C]/20 bg-white px-4 py-2.5 text-xs font-semibold text-[#1C1C1C] transition-colors hover:border-[#1C1C1C]"
+                    >
+                      <span>Open App</span>
+                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  ) : (
+                    <Link
+                      href={tool.liveUrl}
+                      className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-full border border-[#1C1C1C]/20 bg-white px-4 py-2.5 text-xs font-semibold text-[#1C1C1C] transition-colors hover:border-[#1C1C1C]"
+                    >
+                      <span>Request Access</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </Link>
+                  )}
                 </div>
               </SpotlightCard>
             );

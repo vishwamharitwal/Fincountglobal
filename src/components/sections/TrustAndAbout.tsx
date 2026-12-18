@@ -54,7 +54,7 @@ export default function TrustAndAbout() {
               key={pillar.label}
               className={
                 idx === 1
-                  ? 'rounded-2xl bg-[#1C1C1C] p-6 text-white shadow-[0_16px_36px_-18px_rgba(56,189,248,0.45)]'
+                  ? 'rounded-2xl bg-[#1C1C1C] p-6 text-white'
                   : 'rounded-2xl border border-[#1C1C1C] bg-white p-6'
               }
             >

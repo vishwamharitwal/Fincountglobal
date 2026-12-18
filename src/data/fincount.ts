@@ -15,39 +15,40 @@ export const CONTACT = {
   instagramUrl: 'https://instagram.com',
 };
 
-export const CLIENT_SLOTS = [
-  { code: 'AH', name: 'Alder & Hill CPA', region: 'Texas, US' },
-  { code: 'NC', name: 'Northbridge Advisory', region: 'London, UK' },
-  { code: 'KM', name: 'Kestrel Tax Group', region: 'Ontario, CA' },
-  { code: 'VR', name: 'Veridian Books LLP', region: 'New York, US' },
-  { code: 'BM', name: 'Bayside Ledger Co.', region: 'Sydney, AU' },
-  { code: 'SL', name: 'Summitline Partners', region: 'Chicago, US' },
-  { code: 'PR', name: 'Pinnacle Retail CFO', region: 'Dubai, UAE' },
-  { code: 'HC', name: 'Harborview Practices', region: 'Toronto, CA' },
-];
-
 export const ABOUT_FEATURES = [
-  { title: 'Dedicated team', detail: 'Assigned staff and senior accountants who stay on your accounts month after month.' },
-  { title: 'Checklist process', detail: 'Standardized close, reconciliation, and workpaper checklists before any file leaves our desk.' },
-  { title: 'Reviewed work', detail: 'Every ledger, return draft, and schedule undergoes second-level senior review.' },
-  { title: 'Clear updates', detail: 'Daily or weekly status trackers, query logs, and predictable turnaround times.' },
+  {
+    title: 'Dedicated team continuity',
+    detail: 'Assigned Staff and Senior Accountants stay on your client roster month after month—no rotating labor pool.',
+  },
+  {
+    title: 'Workpaper & close discipline',
+    detail: 'Standardized tie-outs, lead sheets, and close checklists formatted to match your firm templates.',
+  },
+  {
+    title: 'Two-tier senior review',
+    detail: 'Every ledger, reconciliation, and return draft passes preparer-to-senior review before it reaches your desk.',
+  },
+  {
+    title: 'Overnight turnaround & logs',
+    detail: 'Work prepared overnight in India with clear morning query logs so your team starts the day review-ready.',
+  },
 ];
 
 export const ABOUT_PILLARS = [
   {
     label: 'Objective',
-    title: 'Dependable back-office capacity',
-    body: 'Give CPA firms and growing businesses structured accounting execution without hiring delays or overhead.',
+    title: 'Reliable back-office capacity',
+    body: 'Give accounting practices structured bookkeeping, payroll, and workpaper execution without local hiring delays or fixed overhead.',
   },
   {
     label: 'Mission',
-    title: 'Zero-friction white-label delivery',
-    body: 'Operate invisibly inside your workflows so you keep full client trust, review control, and advisory margin.',
+    title: 'White-label delivery under strict NDA',
+    body: 'Operate invisibly inside your systems under strict non-solicitation so you keep full client ownership, partner sign-off, and advisory margin.',
   },
   {
     label: 'Vision',
-    title: 'Long-term practice partnership',
-    body: 'Become the steady India-based accounting bench that scales with your firm through every tax season and expansion.',
+    title: 'Long-term practice bench',
+    body: 'Serve as the steady India accounting bench that scales with your firm across monthly closes, tax deadlines, and audit cycles.',
   },
 ];
 
@@ -63,28 +64,28 @@ export const SERVICES: ServiceItem[] = [
     id: 'accounting-bookkeeping',
     title: 'Accounting & Bookkeeping',
     category: 'Core Accounting',
-    summary: 'Full-cycle general ledger maintenance built for audit-ready monthly closes.',
+    summary: 'Full-cycle general ledger maintenance for audit-ready monthly closes.',
     bullets: ['Chart of accounts upkeep', 'Journal entries and accruals', 'Month-end close workpapers'],
   },
   {
     id: 'day-to-day-accounting',
     title: 'Day-to-Day Accounting',
     category: 'Core Accounting',
-    summary: 'Consistent daily transaction coding so books stay current all month.',
-    bullets: ['Daily bank feed categorization', 'Invoice & receipt matching', 'Real-time exception flagging'],
+    summary: 'Daily coding of sales, purchases, receipts, and payments so books stay current.',
+    bullets: ['Sales, purchase, receipt & payment coding', 'Invoice & receipt matching', 'Mismatch & missing-receipt alerts'],
   },
   {
     id: 'accounts-payable',
     title: 'Accounts Payable',
     category: 'Core Accounting',
-    summary: 'End-to-end vendor bill processing, approvals, and aging hygiene.',
-    bullets: ['Bill capture & three-way check', 'Payment batch preparation', 'Vendor statement reconciliation'],
+    summary: 'Vendor bill processing, payment approvals, and overdue balance tracking.',
+    bullets: ['PO, receipt & bill matching', 'Payment batch preparation', 'Vendor statement reconciliation'],
   },
   {
     id: 'accounts-receivable',
     title: 'Accounts Receivable',
     category: 'Core Accounting',
-    summary: 'Accurate customer invoicing, payment application, and aging follow-ups.',
+    summary: 'Customer invoicing, payment allocation, and overdue follow-up schedules.',
     bullets: ['Customer billing & credit notes', 'Payment allocation & clearing', 'AR aging & reminder schedules'],
   },
   {
@@ -92,28 +93,42 @@ export const SERVICES: ServiceItem[] = [
     title: 'Bank & Credit Card Reconciliation',
     category: 'Core Accounting',
     summary: 'Line-by-line tie-outs across all checking, merchant, and card feeds.',
-    bullets: ['Multi-currency bank tie-outs', 'Stripe/PayPal clearing checks', 'Unmatched item query logs'],
+    bullets: ['Multi-currency bank tie-outs', 'Stripe & PayPal clearing checks', 'Unmatched item query logs'],
   },
   {
     id: 'fixed-assets-accounting',
     title: 'Fixed Assets Accounting',
     category: 'Core Accounting',
-    summary: 'Structured asset registers with accurate depreciation and disposal schedules.',
+    summary: 'Asset registers with monthly depreciation and disposal schedules.',
     bullets: ['Capitalization & asset tagging', 'Monthly depreciation runs', 'Addition & disposal roll-forwards'],
   },
   {
     id: 'bookkeeping-cleanup',
     title: 'Bookkeeping Cleanup & Catch-up',
     category: 'Core Accounting',
-    summary: 'Rapid historical backlog reconstruction for messy or behind-schedule books.',
+    summary: 'Historical backlog reconstruction for behind-schedule or messy books.',
     bullets: ['Multi-month backlog posting', 'Suspense & misposting fixes', 'Clean opening trial balance'],
   },
   {
     id: 'payroll-processing',
     title: 'Payroll Processing & Compliance',
     category: 'Payroll & Tax',
-    summary: 'Timely payroll runs, deductions, and compliance schedules.',
-    bullets: ['Timesheet & variable pay inputs', 'Payslip prep & payroll journals', 'Statutory & filing support'],
+    summary: 'Accurate wage calculation, tax withholding, pay check issuance, and payroll reports.',
+    bullets: ['Wage calculation & tax withholding', 'Pay check issuance & payroll reports', 'Timesheet & variable pay inputs'],
+  },
+  {
+    id: 'employee-payroll-setup',
+    title: 'Employee Payroll Setup',
+    category: 'Payroll & Tax',
+    summary: 'Structured employee onboarding, tax withholding setup, and payroll schedule configuration.',
+    bullets: ['Employee profile & W-4 tax setup', 'Direct deposit & pay schedule config', 'Deductions, benefits & PTO rules'],
+  },
+  {
+    id: 'payroll-tax-filings-941-w2',
+    title: 'Form 941, 940, W-2 & W-3 Filing',
+    category: 'Payroll & Tax',
+    summary: 'Timely US federal payroll tax filings covering quarterly Form 941, annual Form 940, and W-2/W-3.',
+    bullets: ['Quarterly Form 941 preparation & filing', 'Annual Form 940 (FUTA) return filing', 'Year-end Form W-2 & W-3 reconciliation'],
   },
   {
     id: 'tax-preparation',
@@ -140,14 +155,21 @@ export const SERVICES: ServiceItem[] = [
     id: 'audit-support',
     title: 'Audit Support',
     category: 'Reporting & Advisory',
-    summary: 'Organized PBC lists, lead schedules, and audit query responses.',
-    bullets: ['PBC folder & evidence indexing', 'Lead schedules & tie-out packs', 'Auditor query turnaround'],
+    summary: 'Organized audit document checklists, lead schedules, and query responses.',
+    bullets: ['Audit checklist & evidence indexing', 'Lead schedules & tie-out packs', 'Auditor query turnaround'],
+  },
+  {
+    id: 'financial-statements-compilation',
+    title: 'Financial Statements Compilation',
+    category: 'Reporting & Advisory',
+    summary: 'Compiling balance sheets, income statements, and cash flow statements to assess business financial health.',
+    bullets: ['Balance sheet & trial balance tie-out', 'Income statement (P&L) compilation', 'Cash flow statement & health review'],
   },
   {
     id: 'management-reporting',
     title: 'Management Reporting & Analysis',
     category: 'Reporting & Advisory',
-    summary: 'Decision-ready monthly P&L, balance sheet, cash flow, and variance packs.',
+    summary: 'Monthly P&L, balance sheet, cash flow, and budget variance reports.',
     bullets: ['Monthly MIS & KPI packs', 'Budget vs actual variance notes', 'Departmental & margin views'],
   },
   {
@@ -182,7 +204,7 @@ export const SERVICES: ServiceItem[] = [
     id: 'white-label-bookkeeping',
     title: 'White Label Bookkeeping',
     category: 'Teams & White Label',
-    summary: 'Scalable monthly bookkeeping pods built exclusively for CPA practices.',
+    summary: 'Scalable monthly bookkeeping teams built exclusively for CPA practices.',
     bullets: ['Fixed per-client workflows', 'Busy-season surge capacity', 'Standardized close checklists'],
   },
   {
@@ -202,12 +224,12 @@ export const SERVICES: ServiceItem[] = [
 ];
 
 export const OUTSOURCE_BENEFITS = [
-  { title: 'Lower cost', detail: 'Cut fixed payroll, office, and recruitment spend while preserving CPA-grade accuracy.' },
-  { title: 'Scale up or down', detail: 'Add capacity before tax or audit peaks and flex smoothly when volume normalizes.' },
-  { title: 'Focus on your core work', detail: 'Free partner and senior hours for client relationships, tax strategy, and advisory.' },
-  { title: 'Skilled accountants', detail: 'Work with trained accounting graduates and senior reviewers fluent in cloud ledgers.' },
-  { title: 'Compliance on time', detail: 'Checklist-driven close calendars keep payroll, sales tax, and year-end filings on schedule.' },
-  { title: 'Faster turnaround', detail: 'Overnight India time-zone execution means workpapers wait in your inbox every morning.' },
+  { title: 'Lower fixed overhead', detail: 'Cut local payroll, recruiting, and desk overhead while keeping workpaper accuracy under your partner review.' },
+  { title: 'Scale up or down cleanly', detail: 'Add capacity ahead of tax or audit peaks and flex down when seasonal volume normalizes.' },
+  { title: 'Protect partner focus', detail: 'Free partner and manager hours for client advisory, tax planning, and practice growth.' },
+  { title: 'Cloud-fluent accountants', detail: 'Work with trained accounting staff and senior reviewers experienced in QuickBooks, Xero, Sage, NetSuite, and tax suites.' },
+  { title: 'Deadline-driven compliance', detail: 'Shared close calendars keep Form 941/940, W-2/W-3, sales tax, VAT/GST, and year-end binders on schedule.' },
+  { title: 'Overnight turnaround', detail: 'India time-zone execution with US/UK/AU overlap hours means clean workpapers wait in your inbox each morning.' },
 ];
 
 export const TEAM_ROLES = [
@@ -238,14 +260,14 @@ export const TEAM_ROLES = [
 export const SEGMENTS = {
   cpa: {
     label: 'CPA & accounting firms',
-    headline: 'Expand firm capacity without diluting your brand or margins.',
+    headline: 'Expand firm capacity without diluting your brand or partner control.',
     description:
-      'Plug our India-based team behind your partners and managers. We follow your workpaper templates, communicate strictly with your internal team, and step up during busy tax and audit months.',
+      'Plug our India-based team behind your partners and managers. We follow your workpaper templates and tick-marks, communicate strictly with your internal team under NDA, and step up during busy tax and audit months.',
     points: [
-      '100% white-label delivery — your clients see only your firm name',
-      'Busy-season ramp-up without permanent payroll lock-in',
-      'Two-tier preparer + senior reviewer quality checks',
-      'Seamless seat scaling from 1 accountant to a full client pod',
+      '100% white-label delivery with strict non-solicitation — clients see only your firm',
+      'Start safely with a low-friction pilot or single backlog cleanup',
+      'Two-tier preparer + senior reviewer quality checks before delivery',
+      'Scale cleanly from 1 dedicated accountant to a full client team',
     ],
   },
   smb: {
@@ -269,7 +291,7 @@ export const INDUSTRIES = [
   { name: 'Manufacturing & Trading', note: 'COGS, landed cost tracking & vendor payables' },
   { name: 'IT & Professional Services', note: 'Time-and-material billing, retainers & deferred revenue' },
   { name: 'Hospitality & Restaurants', note: 'POS daily sales tie-outs, tips & prime cost tracking' },
-  { name: 'Non-profits & Funds', note: 'Restricted grant tracking, fund NAV & audit PBC packs' },
+  { name: 'Non-profits & Funds', note: 'Restricted grant tracking, fund NAV & audit document packs' },
   { name: 'Startups & SMEs', note: 'Burn-rate reporting, runway models & investor packs' },
 ];
 
@@ -346,32 +368,32 @@ export const PRICING_MODELS = [
     title: 'White label partner',
     tag: 'For CPA Firms',
     priceLine: 'Volume-based quote',
-    detail: 'Structured multi-client capacity for CPA and accounting firms seeking silent delivery under their own brand.',
-    bullets: ['Tiered rates as client count grows', 'Busy-season surge bench included', '100% firm-branded workpapers'],
+    detail: 'Multi-client capacity for CPA and accounting firms seeking silent delivery under their own brand.',
+    bullets: ['Tiered rates as client count grows', 'Extra busy-season capacity included', '100% firm-branded workpapers'],
   },
 ];
 
 export const CLIENT_REVIEWS = [
   {
     quote:
-      'Moving 38 monthly bookkeeping files to FincountGlobal gave our partners back 25+ hours every week during tax season without changing how our clients experience our firm.',
-    author: 'Managing Partner (Placeholder)',
-    firm: 'Mid-Size CPA Practice — Texas',
-    note: 'Sample testimonial placeholder',
+      'Moving our recurring monthly bookkeeping files to FincountGlobal gave our partners back significant review hours each week during tax season—without changing how clients experience our firm.',
+    author: 'Managing Partner',
+    firm: 'CPA Practice — Texas, US',
+    note: 'Representative partner outcome',
   },
   {
     quote:
-      'Their checklist discipline and morning query logs mean I spend 15 minutes reviewing clean reconciliations instead of chasing missing receipts all Friday.',
-    author: 'Director of Client Accounting (Placeholder)',
-    firm: 'Advisory & Tax Firm — Ontario',
-    note: 'Sample testimonial placeholder',
+      'Checklist discipline and morning query logs mean our managers spend minutes reviewing clean reconciliations instead of chasing missing receipts at week-end.',
+    author: 'Director of Client Accounting',
+    firm: 'Advisory & Tax Firm — Ontario, CA',
+    note: 'Representative partner outcome',
   },
   {
     quote:
-      'We started with one cleanup project and quickly added a dedicated Staff Accountant seat. Turnaround is steady and communication stays crisp.',
-    author: 'Finance Controller (Placeholder)',
-    firm: 'Multi-Brand E-Commerce Group — UK',
-    note: 'Sample testimonial placeholder',
+      'We started with a single backlog cleanup and quickly added a dedicated Staff Accountant seat. Turnaround is steady and communication stays direct.',
+    author: 'Finance Controller',
+    firm: 'Multi-Brand Retail Group — UK',
+    note: 'Representative client outcome',
   },
 ];
 
@@ -402,7 +424,7 @@ export const GUIDES = [
     title: 'How white label accounting works for CPA firms',
     readTime: '3 min read',
     tag: 'CPA Practices',
-    summary: 'How back-office pods stay invisible to end clients while lifting firm margins and busy-season capacity.',
+    summary: 'How back-office accounting teams stay invisible to end clients while lifting firm margins and busy-season capacity.',
     takeaways: [
       'Your firm owns the client relationship, billing, and final sign-off.',
       'Teams operate inside your existing practice management and cloud ledger tools.',
@@ -434,31 +456,31 @@ export interface SoftwareProduct {
 
 export const SOFTWARE_PRODUCTS: SoftwareProduct[] = [
   {
-    id: 'software-1',
-    name: 'Software Product 01 (Replace Name)',
-    badge: 'In-House Tool',
-    status: 'Placeholder Slot',
-    summary: 'Built to automate repetitive accounting, reconciliation, or client workflow tasks for teams.',
-    highlights: ['Fast cloud access', 'Clean team dashboard', 'Export-ready reports'],
-    liveUrl: '#contact',
+    id: 'reconciliation-utility',
+    name: 'Bank & Gateway Reconciliation Utility',
+    badge: 'Internal Tool',
+    status: 'Active in Delivery',
+    summary: 'Matches checking, credit card, Stripe, and PayPal statements against ledger exports to flag unmatched items fast.',
+    highlights: ['Multi-account statement tie-outs', 'Unmatched item exception list', 'Clean export for senior review'],
+    liveUrl: '/contact',
   },
   {
-    id: 'software-2',
-    name: 'Software Product 02 (Replace Name)',
-    badge: 'Client Utility',
-    status: 'Placeholder Slot',
-    summary: 'Streamlines document collection, deadline tracking, and status visibility across client files.',
-    highlights: ['Role-based access', 'Automated reminders', 'Audit-ready logs'],
-    liveUrl: '#contact',
+    id: 'close-document-tracker',
+    name: 'Month-End Close & Document Tracker',
+    badge: 'Client Workflow',
+    status: 'Active in Delivery',
+    summary: 'Tracks open client queries, missing bills, and close checklist sign-offs across every monthly engagement.',
+    highlights: ['Shared open-item query logs', 'Scheduled follow-up reminders', 'Time-stamped review trail'],
+    liveUrl: '/contact',
   },
   {
-    id: 'software-3',
-    name: 'Software Product 03 (Replace Name)',
-    badge: 'Automation Suite',
-    status: 'Placeholder Slot',
-    summary: 'Speeds up monthly reporting, data cleanup, and back-office review cycles.',
-    highlights: ['Zero manual copy-paste', 'Error & exception checks', 'Works with cloud ledgers'],
-    liveUrl: '#contact',
+    id: 'workpaper-formatter',
+    name: 'Workpaper & Schedule Formatter',
+    badge: 'Reporting Utility',
+    status: 'Active in Delivery',
+    summary: 'Standardizes trial balance mappings, fixed-asset roll-forwards, and year-end schedules to match your firm templates.',
+    highlights: ['Consistent lead-sheet formatting', 'Pre-review variance checks', 'Works with QuickBooks & Xero exports'],
+    liveUrl: '/contact',
   },
 ];
 

@@ -28,7 +28,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
               20 accounting &amp; back-office services across 4 specialized lines.
             </h2>
             <p className="max-w-md text-sm leading-relaxed text-[#1C1C1C]/75">
-              Start with one service line or combine a full white-label pod. Every engagement includes senior review.
+              Start with one service line or combine a full white-label accounting team. Every engagement includes senior review.
             </p>
           </div>
 
@@ -82,18 +82,12 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
               transition={{ duration: 0.22 }}
               className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3"
             >
-              {visibleServices.map((service, idx) => (
+              {visibleServices.map(service => (
                 <div
                   key={service.id}
-                  className="flex flex-col justify-between rounded-2xl border border-[#1C1C1C]/12 bg-white p-6 transition-all hover:-translate-y-0.5 hover:border-[#38BDF8] hover:shadow-[0_18px_36px_-20px_rgba(28,28,28,0.22)]"
+                  className="flex flex-col justify-between rounded-2xl border border-[#1C1C1C]/12 bg-white p-6 transition-all hover:-translate-y-0.5 hover:border-[#1C1C1C] hover:shadow-[0_14px_28px_-18px_rgba(28,28,28,0.2)]"
                 >
                   <div>
-                    <div className="mb-3 flex items-center justify-between">
-                      <span className="font-mono text-xs font-bold text-[#1C1C1C]/45">
-                        {String(idx + 1).padStart(2, '0')}
-                      </span>
-                      <span className="h-1.5 w-1.5 rounded-full bg-[#38BDF8]" aria-hidden="true" />
-                    </div>
                     <Link
                       href={`/services/${service.id}`}
                       className="group inline-flex items-center gap-1.5 text-lg font-bold text-[#1C1C1C] transition-colors hover:underline"
@@ -177,9 +171,6 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
 
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <span className="inline-block rounded-full bg-white px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#1C1C1C]">
-              Why Outsource
-            </span>
             <BlurText
               as="h2"
               text="Six operational advantages from day one."
@@ -189,7 +180,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
               trigger="view"
               blur={5}
               distance={18}
-              className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl"
+              className="text-3xl font-bold tracking-tight text-white sm:text-4xl"
             />
           </div>
 

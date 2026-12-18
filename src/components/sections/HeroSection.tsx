@@ -54,13 +54,13 @@ export default function HeroSection() {
             {...fadeUp(0.08)}
             className="mt-5 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg"
           >
-            White-label accounting, bookkeeping, tax, and audit support from India. You review every file—your clients only see your firm&apos;s name.
+            Dedicated India-based accountants working inside your cloud software and workpaper templates. Two-tier senior review, overnight turnaround—your clients only ever see your firm&apos;s name.
           </motion.p>
 
           <motion.div {...fadeUp(0.14)} className="mt-8 flex flex-wrap items-center gap-3.5">
             <Link
               href="/contact"
-              className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-[#38BDF8] px-7 py-3.5 text-sm font-semibold text-[#090D14] shadow-[0_14px_30px_-10px_rgba(56,189,248,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-white"
+              className="inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-[#38BDF8] px-7 py-3.5 text-sm font-semibold text-[#090D14] transition-all duration-200 hover:-translate-y-0.5 hover:bg-white"
             >
               <span>Talk to Us</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />

@@ -19,7 +19,7 @@ export default function HomeServicesBento() {
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <h2 className="text-3xl font-bold tracking-tight text-[#1C1C1C] sm:text-4xl">
-              Four service lines. Pick one or build a full pod.
+              Four service lines. Pick one or build a full accounting team.
             </h2>
           </div>
 
